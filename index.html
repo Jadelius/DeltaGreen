@@ -15,8 +15,8 @@
   <main id="puerta" class="puerta">
     <form id="form-clave" class="acceso" autocomplete="off">
       <label for="clave" class="solo-lectores">Contraseña</label>
-      <input id="clave" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" autofocus>
       <div class="intentos" aria-hidden="true"><span></span><span></span><span></span></div>
+      <input id="clave" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" autofocus>
       <p id="estado" class="solo-lectores" role="status"></p>
     </form>
   </main>
@@ -33,8 +33,20 @@
       <div id="conversacion" class="conversacion" hidden></div>
     </section>
 
-    <section class="libreta" aria-label="Diario">
-      <div id="entradas"></div>
+    <section class="cuaderno" aria-label="Diario">
+      <button id="tapa" class="tapa" aria-label="Abrir el diario"><span class="rotulo">Diario</span></button>
+
+      <div id="abierto" class="abierto" hidden>
+        <article id="hoja" class="libreta">
+          <div id="entradas"></div>
+        </article>
+        <nav class="pie-libreta" aria-label="Páginas del diario">
+          <button id="btn-ant" type="button">Anterior</button>
+          <span id="indicador" role="status"></span>
+          <button id="btn-sig" type="button">Siguiente</button>
+          <button id="btn-cerrar" type="button">Cerrar</button>
+        </nav>
+      </div>
     </section>
 
   </div>
