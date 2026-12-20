@@ -11,6 +11,9 @@
 </head>
 <body class="en-puerta">
 
+  <!-- MESA DE MADERA (fondo) -->
+  <div class="mesa" aria-hidden="true"></div>
+
   <!-- PANTALLA DE CONTRASEÑA -->
   <main id="puerta" class="puerta">
     <form id="form-clave" class="acceso" autocomplete="off">
@@ -24,7 +27,7 @@
   <!-- CONTENIDO -->
   <div id="contenido" class="contenido" hidden>
 
-    <section class="pista">
+    <section class="pista" hidden>
       <button id="btn-pista" class="pista-boton" aria-expanded="false" aria-controls="conversacion">
         <span class="pista-emoji" aria-hidden="true">🎧</span>
         <span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -34,15 +37,16 @@
     </section>
 
     <section class="cuaderno" aria-label="Diario">
-      <button id="tapa" class="tapa" aria-label="Abrir el diario"><span class="rotulo">Diario</span></button>
+      <button id="tapa" class="tapa" aria-label="Abrir el diario"></button>
 
       <div id="abierto" class="abierto" hidden>
         <article id="hoja" class="libreta">
-          <div id="entradas"></div>
+          <div class="papel"><div id="entradas"></div></div>
+          <div id="deco" class="deco" aria-hidden="true"></div>
+          <span id="num" class="num"></span>
         </article>
         <nav class="pie-libreta" aria-label="Páginas del diario">
           <button id="btn-ant" type="button">Anterior</button>
-          <span id="indicador" role="status"></span>
           <button id="btn-sig" type="button">Siguiente</button>
           <button id="btn-cerrar" type="button">Cerrar</button>
         </nav>
