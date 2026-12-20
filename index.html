@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PANTALLA DE CONTRASEÑA -->
+  <main id="puerta" class="puerta">
+    <form id="form-clave" class="etiqueta" autocomplete="off">
+      <label for="clave">Contraseña</label>
+      <input id="clave" type="password" autofocus>
+      <button type="submit">Entrar</button>
+      <p id="error" class="error" role="alert" hidden>Contraseña incorrecta. Prueba de nuevo.</p>
+    </form>
+  </main>
+
+  <!-- CONTENIDO -->
+  <div id="contenido" class="contenido" hidden>
+
+    <section class="pista">
+      <button id="btn-pista" class="pista-boton" aria-expanded="false" aria-controls="conversacion">
+        <span class="pista-emoji" aria-hidden="true">🎧</span>
+        <span class="onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="pista-texto">Escuchar la conversación</span>
+      </button>
+      <div id="conversacion" class="conversacion" hidden></div>
+    </section>
+
+    <section class="libreta" aria-label="Diario">
+      <div id="entradas"></div>
+    </section>
+
+  </div>
+
+  <script src="data/conversacion.js"></script>
+  <script src="data/diario.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
