@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="en-puerta">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,15 +9,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="en-puerta">
 
   <!-- PANTALLA DE CONTRASEÑA -->
   <main id="puerta" class="puerta">
-    <form id="form-clave" class="etiqueta" autocomplete="off">
-      <label for="clave">Contraseña</label>
-      <input id="clave" type="password" autofocus>
-      <button type="submit">Entrar</button>
-      <p id="error" class="error" role="alert" hidden>Contraseña incorrecta. Prueba de nuevo.</p>
+    <form id="form-clave" class="acceso" autocomplete="off">
+      <label for="clave" class="solo-lectores">Contraseña</label>
+      <input id="clave" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" autofocus>
+      <div class="intentos" aria-hidden="true"><span></span><span></span><span></span></div>
+      <p id="estado" class="solo-lectores" role="status"></p>
     </form>
   </main>
 
@@ -39,8 +39,8 @@
 
   </div>
 
-  <script src="data/conversacion.js"></script>
-  <script src="data/diario.js"></script>
+  <script src="conversacion.js"></script>
+  <script src="diario.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
